@@ -78,6 +78,8 @@ examples/
 
 Running daily on the author's two machines since 2026-11. As of 2026-12-14 the registry holds **52 series, 339 legs, 324 sessions**. Engine version v2.6.1 (2026-12-13); roughly twenty releases in three weeks, each documented with a design note and measured evidence (`docs/design-notes/`, `docs/CHANGELOG.md`, `docs/EVIDENCE.md`).
 
+Adoption is brand new — and the qualification evidence here is deliberately not stars or downloads: it is the production record (two machines, every workday since 2026-11) and the per-release design notes with measured evidence listed above.
+
 ## Design principles / 设计原则
 
 1. **Scripts name things; the model only writes state.** Series names, leg numbers, tokens and session parameters all come from the script — the model cannot drift them.
