@@ -1,0 +1,93 @@
+{
+ "_comment": "trimmed example — top-level registry shape + one closed series (first 2 legs only); live registry is ~1MB",
+ "version": 2,
+ "series": {
+  "S261203-200321-c128": {
+   "name": "本地模型工具",
+   "status": "closed",
+   "mode": "yolo",
+   "workspace": "/Users/a123/.zcode/workspace/d41898dc-ccde-444b-a894-8b8a4fee6bac",
+   "project": "d41898dc-ccde-444b-a894-8b8a4fee6bac",
+   "created": "2026-12-03 20:03:21",
+   "legs": [
+    {
+     "n": 1,
+     "session": "sess_71e29991-a2cf-4862-88b2-a2fdbdaaf682",
+     "status": "handed_off",
+     "mode": "build",
+     "started": "2026-12-03 17:44",
+     "workspace": "/Users/a123/.zcode/workspace/d41898dc-ccde-444b-a894-8b8a4fee6bac",
+     "handoff": "/Users/a123/.zcode/workspace/d41898dc-ccde-444b-a894-8b8a4fee6bac/HANDOFF.md",
+     "handed_off": "2026-12-03 20:03:21"
+    },
+    {
+     "n": 2,
+     "session": "sess_80bfbece-fd47-4f16-9a10-5501fd92ce7a",
+     "status": "active",
+     "token": "",
+     "created": "2026-12-03 20:03:21",
+     "created_ts": 1796299401504,
+     "handoff": "/Users/a123/.zcode/workspace/d41898dc-ccde-444b-a894-8b8a4fee6bac/HANDOFF.md",
+     "first_message": "/Users/a123/.zcode/workspace/d41898dc-ccde-444b-a894-8b8a4fee6bac/HANDOFF.first-message.md",
+     "workspace": "/Users/a123/.zcode/workspace/d41898dc-ccde-444b-a894-8b8a4fee6bac",
+     "mode": "yolo",
+     "project": "d41898dc-ccde-444b-a894-8b8a4fee6bac",
+     "model": "account:bigmodel-individual-coding-plan/GLM-5.4",
+     "claim": null,
+     "handoff_id": "e6b530416dfc44d7",
+     "checkpoint": "/Users/a123/.zcode/handoff/checkpoints/S261203-200321-c128/cp-002-e6b530416dfc44d7.json",
+     "bound_token": "de116df8c406bb48",
+     "started": "2026-12-03 20:03:43",
+     "started_ts": 1796299423015,
+     "consumed": {
+      "session": "sess_80bfbece-fd47-4f16-9a10-5501fd92ce7a",
+      "at": "2026-12-03 20:03:43",
+      "handoff_id": "e6b530416dfc44d7"
+     }
+    }
+   ],
+   "mode_upgraded": {
+    "from": "build",
+    "at": "2026-12-03 20:03:21",
+    "leg": 1,
+    "session": "sess_71e29991-a2cf-4862-88b2-a2fdbdaaf682"
+   },
+   "project_why": "目录在项目「本地模型」里",
+   "checkpoint_log": [
+    {
+     "seq": 2,
+     "handoff_id": "e6b530416dfc44d7",
+     "path": "/Users/a123/.zcode/handoff/checkpoints/S261203-200321-c128/cp-002-e6b530416dfc44d7.json",
+     "card_hash": "a4b98db9f8c1145b0fbe5ca64e24fbdd628c1b782406a34a31fbd7722122c4b3",
+     "status": "active",
+     "created": "2026-12-03 20:03:21",
+     "previous_checkpoint_hash": null,
+     "previous_checkpoint_seq": null
+    }
+   ],
+   "active_checkpoint": {
+    "seq": 2,
+    "handoff_id": "e6b530416dfc44d7",
+    "path": "/Users/a123/.zcode/handoff/checkpoints/S261203-200321-c128/cp-002-e6b530416dfc44d7.json",
+    "card_hash": "a4b98db9f8c1145b0fbe5ca64e24fbdd628c1b782406a34a31fbd7722122c4b3",
+    "status": "active",
+    "created": "2026-12-03 20:03:21",
+    "previous_checkpoint_hash": null,
+    "previous_checkpoint_seq": null
+   },
+   "updated": "2026-12-03 20:03:21",
+   "closed": "2026-12-03 20:52:55"
+  }
+ },
+ "by_session": {
+  "sess_1f51e8a6-0d1a-4b8d-b5b7-ff3d12f2e1f5": {
+   "series": "S261127-151734-9568",
+   "leg": 1
+  },
+  "sess_1775f3d7-c465-4836-bca3-88c4bbe913e4": {
+   "series": "S261126-235201-2696",
+   "leg": 2
+  }
+ },
+ "pending_since_ts": 0
+}

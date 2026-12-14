@@ -1,0 +1,8 @@
+# runtime data — never commit
+.state/
+*.log
+__pycache__/
+.DS_Store
+
+# development backups (CHANGELOG records what each replaced)
+*.bak-*

@@ -1,0 +1,36 @@
+{
+ "schema_version": 1,
+ "kind": "soft",
+ "gen": 3,
+ "series_id": null,
+ "leg": null,
+ "session": "e36e9f4a-53f1-4a44-b4a8-e87f196d00ff",
+ "created_at": "2026-12-14 09:42:27",
+ "state_path": "/Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/TrainLoop/state01.md",
+ "state_sha256": "55e24ca9c2dbd4de9fee36da230db63c30e40e42c099eb80a0419371fc6f4654",
+ "state_text": "# 训衡 TrainLoop · 状态文件\n\n## 1. 任务与目标\n\nEric 2026-12-12 指令：用 Xcode 做一个面向手机的 iOS App，服务全天戴 Apple Watch 的体育生。\n通过视频记录训练，结合手表数据＋三餐饮食＋睡眠＋自我评分做成闭环；数据填全后 App 直接给专业建议\n（例：「最近强度过大，应适当减少训练量」）；适配所有体育类型；佳明／高驰用户一键绑定导入手表数据。\n**本阶段只搭框架，具体功能先不做。** 用上 apple-design 和 jaimejunr-frontend-design 两个 skill。\n\n## 2. 产物\n\n- /Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/github-relay-pack/INFO.md（发布＋申请信息包）\n- /Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/github-relay-pack/zcode-relay/（仓库草稿 55 文件；已 git init -b main ＋ git add，未 commit——身份和远端等 Eric）\n- /Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/TrainLoop/README.md（前一任务产物，棒在系列会话里继续，见 state02–11.md）\n\n## 3. 进度与下一步\n\n已完成（2026-12-14，任务＝接力规则发 GitHub＋申请 Codex 开源计划）：\n- 盘点接力系统全部文件（hooks 13 件、AGENTS.d 7 件、登记簿/检查点/软世代结构）；实算统计：52 系列／338 棒／323 会话\n- 仓库草稿搭好：55 文件（hooks 核心 6＋companions 7＋docs 35＋examples 4＋根 3）；RELAY-RULES.md＝AGENTS.md 第 6 节逐字抽取（diff 全等）；README 双语、MIT、.gitignore\n- INFO.md 信息包：发布清单（含排除项与六个注意点）、仓库元数据、申请草稿（EN＋CN）、Eric 待拍板 5 件、推送命令\n- 脚本自检全过：STAGED=55、RR-BODY-IDENTICAL、LAYOUT-OK、examples 非空、add_parser 19 处、版本头 v2.6.1\n- 事实核（上一轮）：Codex 开源计划＝6 个月免费 ChatGPT Pro（非 3 个月）、无 star 硬指标、官网申请\n- qa-reviewer 模式一审核 INFO＋README（五个核对点）：已派、等裁决\n\n下一步（等 Eric 拍板 INFO §4 五件：GitHub 用户名／仓库名／git 身份／推送认证／LICENSE 作者名）：\n- 照 INFO §5 命令 commit＋push；OpenAI 官网用 §3 草稿提交申请\n- qa-reviewer 裁决后最小修复＋增量复核\n- TrainLoop 前一任务的下一步（佳明/高驰真实 API 等）在系列会话 state11.md §3，不在本文件\n\n## 4. 契约基线\n\n- 负荷口径＝时长×RPE（TRIMP 近似），与项目无关；加项目只改 SportType 枚举\n- 恢复度分带：<45 需要恢复／<65 负荷偏大／<80 状态平稳／其余状态出色\n- ACWR 阈值：>1.3 触发减量建议；ReadinessEngine 扣分 1.5→-15、1.3→-8、<0.8→-6（两处同口径）\n- 测试钩子：`simctl launch <udid> com.trainloop.app -TLTab <tab>`\n\n## 5. 已知风险与坑\n\n- 本机唯一手机模拟器是 iPhone Duo（tab bar 渲染成右侧 sidebar，设备适配非 bug）；标准 iPhone 类型在 iOS 27.1 runtime 下建不出来；Simulator.app 无 GUI 窗口，切页只能靠 -TLTab 钩子；idb 没装，ios_ui_tap 不可用\n- 装 App 时 `simctl install booted` 会撞上同时开着的 Watch 模拟器（family 4 报错），要带 UDID\n- 截图要 `--display=1`（Duo 双显示）\n- SF Symbol 里 table.tennis.pingpong／figure.gymnastics／figure.wrestling 是否存在未验证，不存在会渲染空白\n- 慢接力判定来自钩子比账（soft ≈ 省 60%+）；压缩 pass 提交命令：`python3 ~/.zcode/hooks/handoff_card.py soft --session <本会话ID> --state <本文件>`\n- 示例数据锚点键：sampleData.anchorDay.v2（旧 v1 只记 bool，迁移时先 clearSampleRows 再灌，防双份）\n\n## 9. 修订事件\n\n- R-1（2026-12-14，任务切换）：§1 的任务从「TrainLoop 框架」切到「接力规则发 GitHub＋申请 Codex 开源计划」；TrainLoop 框架转前产物（棒在系列会话继续，state02–11.md 为各棒状态）。§1/4/5 文字本轮不动（TrainLoop 契约照抄保留为基线），切换只记在本事件。依据：Eric 2026-12-14 原话：帮我看看我的接力规则能不能发不到github上然后我就可以申请了，给我所有发布和申请所需的信息。",
+ "artifacts": [
+  {
+   "path": "/Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/github-relay-pack/INFO.md",
+   "kind": "file",
+   "size": 9054,
+   "sha256": "8fc64a9f8c4e036519eeda9e350192979509d862f45e9516ab49685a380bc2ed"
+  },
+  {
+   "path": "/Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/github-relay-pack/zcode-relay/",
+   "kind": "dir"
+  },
+  {
+   "path": "/Users/a123/.zcode/workspace/e36e9f4a-53f1-4a44-b4a8-e87f196d00ff/TrainLoop/README.md",
+   "kind": "file",
+   "size": 4806,
+   "sha256": "35a4b82f81e89a7cf31ac87e6872350b56087049a47e287fcd8bfdd17e67194a"
+  }
+ ],
+ "contract_baseline_hash": null,
+ "prev": {
+  "file": "cp-soft-002-e36e9f4a.json",
+  "state_sha256": "67d88380148ee31721f324e4ef6b42407e791e0332e18c2f30233bc6f005262f"
+ },
+ "notes": []
+}
